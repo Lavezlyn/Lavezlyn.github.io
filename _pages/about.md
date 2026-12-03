@@ -20,7 +20,7 @@ latest_posts:
 
 I am a partner at [Physis](https://physis.inc/), a world model startup building general-purpose foundation models for physical intelligence. I work on training foundation models that learn physical dynamics and predict the consequences of actions. My research spans **world models** and **trustworthy multimodal AI**.
 
-I am a senior undergraduate in Artificial Intelligence at [Yuanpei College](https://yuanpei.pku.edu.cn/), [Peking University](https://www.pku.edu.cn/), advised by [Prof. Yaodong Yang](https://www.yangyaodong.com/) in the [PKU Alignment Group](https://github.com/PKU-Alignment). I am a recipient of the **SenseTime Scholarship** (30 recipients nationwide) and a **Yuanpei Young Scholar** (10 selected annually). My research has been supported by the **Beijing Natural Science Foundation’s QiYan program**.
+I am a senior undergraduate in Artificial Intelligence at [Yuanpei College](https://yuanpei.pku.edu.cn/), [Peking University](https://www.pku.edu.cn/), advised by [Prof. Yaodong Yang](https://www.yangyaodong.com/). I am a recipient of the **SenseTime Scholarship** (30 recipients nationwide) and a **Yuanpei Young Scholar** (10 selected annually). My research has been supported by the **Beijing Natural Science Foundation’s QiYan program**.
 
 ## News
 
