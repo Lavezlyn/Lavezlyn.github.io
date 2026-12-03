@@ -1,6 +1,6 @@
 cv:
   name: Sitong Fang
-  label: Partner at Physis AI
+  label: Partner at Physis
   email: sitongfang1@gmail.com
   website: https://sitongfang.com
   summary: >
@@ -55,9 +55,9 @@ cv:
         summary: "Jiaming Ji\\*, Wenqi Chen\\*, Kaile Wang, Donghai Hong, **Sitong Fang**, Boyuan Chen, Jiayi Zhou, Juntao Dai, Sirui Han, Yike Guo, Yaodong Yang. (* Equal contribution)"
 
     Experience:
-      - company: Physis AI
+      - company: Physis
         position: Partner
-        url: https://physis-ai.com/
+        url: https://physis.inc/
         start_date: "2026.02"
         end_date: "Present"
         highlights:
