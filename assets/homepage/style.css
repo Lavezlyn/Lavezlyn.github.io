@@ -28,7 +28,6 @@
   --hover: #c07112;
   --rule: #e6e6e6;
   --wash: #f7f7f7;
-  --highlight: #ffffe6;
   --distinction: #ad302f;
 }
 * {
@@ -54,7 +53,6 @@ body.dark {
   --hover: #efb86e;
   --rule: #363a40;
   --wash: #24272b;
-  --highlight: #303025;
   --distinction: #f19b91;
 }
 a {
@@ -363,9 +361,6 @@ footer {
   background: var(--bg);
   padding: 12px;
   z-index: 5;
-}
-.paper.highlighted {
-  background: var(--highlight);
 }
 .distinction {
   color: var(--distinction);
